@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:07:33.959Z",
+  "generatedAt": "2026-11-28T17:07:31.186Z",
   "user": {
     "login": "ItsAakif",
     "name": "Aakif Mudel",
@@ -11,16 +11,16 @@
     "publicRepos": 67
   },
   "stats": {
-    "commitsLastYear": 112,
+    "commitsLastYear": 114,
     "pullRequestsLastYear": 2,
     "starsTotal": 33,
-    "allTimeContributions": 915,
-    "thisYearContributions": 394,
-    "currentStreak": 0,
+    "allTimeContributions": 917,
+    "thisYearContributions": 396,
+    "currentStreak": 1,
     "longestStreak": 20
   },
   "calendar": {
-    "totalContributions": 394,
+    "totalContributions": 396,
     "weeks": [
       {
         "days": [
@@ -298,11 +298,11 @@
           },
           {
             "date": "2026-01-22",
-            "count": 0
+            "count": 1
           },
           {
             "date": "2026-01-23",
-            "count": 12
+            "count": 11
           },
           {
             "date": "2026-01-24",
@@ -546,11 +546,11 @@
           },
           {
             "date": "2026-03-17",
-            "count": 1
+            "count": 3
           },
           {
             "date": "2026-03-18",
-            "count": 5
+            "count": 3
           },
           {
             "date": "2026-03-19",
@@ -558,11 +558,11 @@
           },
           {
             "date": "2026-03-20",
-            "count": 0
+            "count": 1
           },
           {
             "date": "2026-03-21",
-            "count": 17
+            "count": 16
           }
         ]
       },
@@ -626,7 +626,7 @@
           },
           {
             "date": "2026-04-04",
-            "count": 1
+            "count": 2
           }
         ]
       },
@@ -634,7 +634,7 @@
         "days": [
           {
             "date": "2026-04-05",
-            "count": 3
+            "count": 2
           },
           {
             "date": "2026-04-06",
@@ -1570,19 +1570,19 @@
           },
           {
             "date": "2026-10-27",
-            "count": 3
+            "count": 5
           },
           {
             "date": "2026-10-28",
-            "count": 13
+            "count": 11
           },
           {
             "date": "2026-10-29",
-            "count": 4
+            "count": 5
           },
           {
             "date": "2026-10-30",
-            "count": 10
+            "count": 9
           },
           {
             "date": "2026-10-31",
@@ -1714,7 +1714,7 @@
           },
           {
             "date": "2026-11-28",
-            "count": 0
+            "count": 2
           }
         ]
       }
@@ -1725,7 +1725,7 @@
       "key": "clearance",
       "name": "Clearance",
       "url": "https://github.com/ItsAakif/clearance",
-      "description": "A self-hosted job search and resume workspace with a 350k-posting ATS catalogue, evidence-gated resumes and an application board.",
+      "description": "Job search and resume workspace with a 350k-posting ATS catalogue and evidence-gated resumes.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 1,
@@ -1740,7 +1740,7 @@
       "key": "trashthetest",
       "name": "TrashTheTest",
       "url": "https://github.com/ItsAakif/TrashTheTest",
-      "description": "Upload a textbook and get cited notes, flashcards, practice questions, an AI tutor and a publishable study site.",
+      "description": "Upload a textbook, get cited notes, flashcards, practice questions and an AI tutor.",
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
@@ -1755,7 +1755,7 @@
       "key": "enamel",
       "name": "Enamel",
       "url": "https://github.com/ItsAakif/Enamel",
-      "description": "A multi-tenant dental practice platform with scheduling, charting, billing, a patient portal and an AI assistant.",
+      "description": "Multi-tenant dental platform: scheduling, charting, billing, portal and AI assistant.",
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
@@ -1770,7 +1770,7 @@
       "key": "freehaven",
       "name": "Freehaven",
       "url": "https://github.com/ItsAakif/freehaven",
-      "description": "A local-first reading app that turns any PDF into a narrated, chapter-by-chapter guide with cited answers.",
+      "description": "A local-first reading app that turns any PDF into a narrated, cited guide.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 1,
@@ -1800,7 +1800,7 @@
       "key": "vault",
       "name": "vault",
       "url": "https://github.com/ItsAakif/vault",
-      "description": "A command centre for notes, projects, jobs and calendar, stored as plain files in your own Google Drive.",
+      "description": "A command centre for notes, projects, jobs and calendar, stored in your Google Drive.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
@@ -1815,7 +1815,7 @@
       "key": "stopthecap",
       "name": "StopTheCap",
       "url": "https://github.com/ItsAakif/StopTheCap",
-      "description": "An AI-text detection research artefact with audited datasets, leakage gates and a DistilBERT model on Hugging Face.",
+      "description": "AI-text detection research with audited datasets, leakage gates and a DistilBERT model.",
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
@@ -1830,7 +1830,7 @@
       "key": "redfence",
       "name": "RedFence",
       "url": "https://github.com/ItsAakif/redfence",
-      "description": "A deterministic benchmark and test harness for security-boundary failures in stateful RAG and tool-using agents.",
+      "description": "A benchmark and test harness for security-boundary failures in RAG and tool-using agents.",
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
@@ -1845,7 +1845,7 @@
       "key": "lgg-audit",
       "name": "LGG Audit",
       "url": "https://github.com/ItsAakif/lgg-audit",
-      "description": "Patient-level glioma segmentation on LGG MRI with a leakage audit, a calibrated U-Net and selective prediction.",
+      "description": "Glioma segmentation on LGG MRI with a leakage audit and a calibrated U-Net.",
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 0,
@@ -1864,7 +1864,11 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": 0,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "53d4b4c",
+        "message": "Pipeline: interactive C compiler visualization (Rust + SolidJS)",
+        "date": "2026-10-16T11:03:10Z"
+      },
       "featured": false
     },
     {
@@ -1875,7 +1879,11 @@
       "language": "C#",
       "languageColor": "#178600",
       "stars": 1,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "8a769f6",
+        "message": "Initial commit: Screens — WinUI 3 wallpaper manager",
+        "date": "2026-11-03T10:26:52Z"
+      },
       "featured": false
     },
     {
@@ -1886,7 +1894,11 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": 0,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "05e27a4",
+        "message": "set up toris",
+        "date": "2026-03-17T20:17:57Z"
+      },
       "featured": false
     },
     {
@@ -1897,7 +1909,11 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": 1,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "fdd06db",
+        "message": "Initial release: TaskTide v1.0.0",
+        "date": "2024-12-09T11:05:11Z"
+      },
       "featured": false
     },
     {
@@ -1908,7 +1924,11 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 0,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "7c5c895",
+        "message": "Add Live Demo",
+        "date": "2025-07-08T21:17:46Z"
+      },
       "featured": false
     },
     {
@@ -1919,7 +1939,11 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 2,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "bf74245",
+        "message": "Initial commit with MIT license",
+        "date": "2024-12-03T12:02:16Z"
+      },
       "featured": false
     },
     {
@@ -1930,7 +1954,11 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 0,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "7e8f482",
+        "message": "Add: Deployment Link in Readme",
+        "date": "2026-04-04T23:41:04Z"
+      },
       "featured": false
     },
     {
@@ -1941,7 +1969,11 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 2,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "09564f5",
+        "message": "Revert \"7\"",
+        "date": "2025-09-27T21:35:51Z"
+      },
       "featured": false
     },
     {
@@ -1952,7 +1984,11 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 1,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "acea8a9",
+        "message": "test(cli): Strip ANSI from CLI help assertions",
+        "date": "2026-11-22T16:44:50Z"
+      },
       "featured": false
     },
     {
@@ -1963,7 +1999,11 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 2,
-      "latestCommit": null,
+      "latestCommit": {
+        "sha": "04be921",
+        "message": "Fix readme",
+        "date": "2025-06-27T20:58:51Z"
+      },
       "featured": false
     }
   ],
@@ -1991,7 +2031,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 9335052
+      "bytes": 9416985
     },
     {
       "name": "Jupyter Notebook",
@@ -2256,7 +2296,9 @@
   },
   "meta": {
     "source": "github",
-    "partial": false,
-    "warnings": []
+    "partial": true,
+    "warnings": [
+      "weather"
+    ]
   }
 }
