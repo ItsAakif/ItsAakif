@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" role="img" aria-label="Dev.to">
+<rect x="0.75" y="0.75" width="198.5" height="46.5" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(56 12)"><path d="M3 2.5h18v19h-18z" fill="none" stroke="#e6edf3" stroke-width="2"/><path d="M7 8l4 4l-4 4" fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="square"/><path d="M13 16h5" fill="none" stroke="#e6edf3" stroke-width="2"/></g>
+<text x="90" y="29.25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Dev.to</text>
+</svg>
