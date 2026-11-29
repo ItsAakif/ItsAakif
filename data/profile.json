@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:07:31.186Z",
+  "generatedAt": "2026-11-29T14:17:29.550Z",
   "user": {
     "login": "ItsAakif",
     "name": "Aakif Mudel",
@@ -16,44 +16,12 @@
     "starsTotal": 33,
     "allTimeContributions": 917,
     "thisYearContributions": 396,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 20
   },
   "calendar": {
     "totalContributions": 396,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 0
-          },
-          {
-            "date": "2025-11-24",
-            "count": 0
-          },
-          {
-            "date": "2025-11-25",
-            "count": 0
-          },
-          {
-            "date": "2025-11-26",
-            "count": 0
-          },
-          {
-            "date": "2025-11-27",
-            "count": 0
-          },
-          {
-            "date": "2025-11-28",
-            "count": 0
-          },
-          {
-            "date": "2025-11-29",
-            "count": 0
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -1717,6 +1685,38 @@
             "count": 2
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 0
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0
+          },
+          {
+            "date": "2026-12-01",
+            "count": 0
+          },
+          {
+            "date": "2026-12-02",
+            "count": 0
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0
+          },
+          {
+            "date": "2026-12-05",
+            "count": 0
+          }
+        ]
       }
     ]
   },
@@ -2290,15 +2290,13 @@
     }
   ],
   "weather": {
-    "code": 0,
-    "temperature": 23.9,
-    "icon": "sun"
+    "code": 1,
+    "temperature": 19.8,
+    "icon": "cloud-sun"
   },
   "meta": {
     "source": "github",
-    "partial": true,
-    "warnings": [
-      "weather"
-    ]
+    "partial": false,
+    "warnings": []
   }
 }
