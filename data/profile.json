@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:25:07.143Z",
+  "generatedAt": "2026-12-06T14:27:30.108Z",
   "user": {
     "login": "ItsAakif",
     "name": "Aakif Mudel",
@@ -11,49 +11,17 @@
     "publicRepos": 68
   },
   "stats": {
-    "commitsLastYear": 145,
+    "commitsLastYear": 169,
     "pullRequestsLastYear": 2,
     "starsTotal": 33,
-    "allTimeContributions": 949,
-    "thisYearContributions": 428,
-    "currentStreak": 4,
+    "allTimeContributions": 973,
+    "thisYearContributions": 452,
+    "currentStreak": 0,
     "longestStreak": 20
   },
   "calendar": {
-    "totalContributions": 428,
+    "totalContributions": 452,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 0
-          },
-          {
-            "date": "2025-12-01",
-            "count": 0
-          },
-          {
-            "date": "2025-12-02",
-            "count": 0
-          },
-          {
-            "date": "2025-12-03",
-            "count": 0
-          },
-          {
-            "date": "2025-12-04",
-            "count": 0
-          },
-          {
-            "date": "2025-12-05",
-            "count": 0
-          },
-          {
-            "date": "2025-12-06",
-            "count": 0
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -1714,7 +1682,39 @@
           },
           {
             "date": "2026-12-05",
-            "count": 5
+            "count": 6
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 23
+          },
+          {
+            "date": "2026-12-07",
+            "count": 0
+          },
+          {
+            "date": "2026-12-08",
+            "count": 0
+          },
+          {
+            "date": "2026-12-09",
+            "count": 0
+          },
+          {
+            "date": "2026-12-10",
+            "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "count": 0
+          },
+          {
+            "date": "2026-12-12",
+            "count": 0
           }
         ]
       }
@@ -2064,6 +2064,11 @@
       "bytes": 1155486
     },
     {
+      "name": "Rust",
+      "color": "#dea584",
+      "bytes": 1055335
+    },
+    {
       "name": "HTML",
       "color": "#e34c26",
       "bytes": 900507
@@ -2087,11 +2092,6 @@
       "name": "Java",
       "color": "#b07219",
       "bytes": 733141
-    },
-    {
-      "name": "Rust",
-      "color": "#dea584",
-      "bytes": 688807
     },
     {
       "name": "Go",
@@ -2291,7 +2291,7 @@
   ],
   "weather": {
     "code": 0,
-    "temperature": 23.6,
+    "temperature": 23.8,
     "icon": "sun"
   },
   "meta": {
