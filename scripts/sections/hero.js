@@ -161,6 +161,45 @@ function clock() {
   return out;
 }
 
+/** Relative luminance of an sRGB hex colour (WCAG 2.x). */
+function luminance(hex) {
+  const raw = String(hex).replace("#", "");
+  const full =
+    raw.length === 3
+      ? raw
+          .split("")
+          .map((ch) => ch + ch)
+          .join("")
+      : raw;
+  const channels = [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16) / 255);
+  const lin = channels.map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2];
+}
+
+/** WCAG contrast ratio between two hex colours. */
+function contrast(a, b) {
+  const la = luminance(a);
+  const lb = luminance(b);
+  const hi = Math.max(la, lb);
+  const lo = Math.min(la, lb);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+/** Pick the candidate ink with the highest WCAG contrast against `bg`. */
+function inkFor(bg) {
+  const candidates = ["#0d1117", "#f0f6fc", "#000000"];
+  let best = candidates[0];
+  let bestRatio = contrast(bg, best);
+  for (const ink of candidates.slice(1)) {
+    const ratio = contrast(bg, ink);
+    if (ratio > bestRatio) {
+      best = ink;
+      bestRatio = ratio;
+    }
+  }
+  return best;
+}
+
 function shelf(languages) {
   const sx = 878;
   const sy = 170;
@@ -173,15 +212,24 @@ function shelf(languages) {
   let x = sx + (sw - total) / 2;
   let out = "";
   for (let i = 0; i < langs.length; i++) {
-    const hgt = 34 + (i % 3) * 7;
+    const hgt = 46 + (i % 3) * 6;
     const color = langs[i].color || "#8b949e";
+    const fullName = langs[i].name || "";
+    // "Jupyter Notebook" cannot fit legibly on a 13px spine.
+    const label = fullName === "Jupyter Notebook" ? "Jupyter" : fullName;
     out += r(x, sy - hgt, bookW, hgt, color);
-    out += `<rect x="${x + 4}" y="${sy - hgt + 4}" width="2" height="${hgt - 8}" fill="#ffffff" fill-opacity="0.25"/>`;
+    out += `<rect x="${x + 10}" y="${sy - hgt + 4}" width="2" height="${hgt - 8}" fill="#ffffff" fill-opacity="0.25"/>`;
+    if (label) {
+      const cx = x + bookW / 2;
+      const size = Math.max(4.5, Math.min(6.5, (hgt - 10) / (label.length * 0.6)));
+      out += `<text transform="translate(${cx} ${sy - 5}) rotate(-90)" text-anchor="start" dominant-baseline="middle" font-family="${MONO_STACK}" font-size="${size}" fill="${inkFor(color)}">${esc(label)}</text>`;
+    }
     x += bookW + gap;
   }
   out += r(sx, sy, sw, sh, room.floorPlank);
   out += r(sx, sy + sh - 2, sw, 2, room.floorLine);
-  return out;
+  const title = `Languages: ${langs.map((l) => l.name || "").join(", ")}`;
+  return `<g id="books"><title>${esc(title)}</title>${out}</g>`;
 }
 
 function desk() {
