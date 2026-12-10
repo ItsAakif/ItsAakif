@@ -10,6 +10,7 @@ import * as config from "./config.js";
 import { loadFont } from "./lib/font.js";
 import { readProfile, writeProfile } from "./lib/cache.js";
 import { colorFor } from "./lib/languages.js";
+import { flattenCalendar, streaks } from "./lib/compute.js";
 
 // Render jobs, in README order. `socials` and `projects` each emit multiple
 // standalone SVGs; the rest emit a single file each.
@@ -97,6 +98,17 @@ function skeletonProfile() {
     weather: { code: 1, temperature: null, icon: "cloud-sun" },
     meta: { source: "github", partial: false, warnings: [] },
   };
+}
+
+/** Recompute streak stats from the loaded calendar (drops padded future days). */
+function applyStreaks(data) {
+  const todayIso = new Date().toISOString().slice(0, 10);
+  if (data.calendar && Array.isArray(data.calendar.weeks)) {
+    const st = streaks(flattenCalendar(data.calendar.weeks), todayIso);
+    if (!data.stats) data.stats = {};
+    data.stats.currentStreak = st.currentStreak;
+    data.stats.longestStreak = st.longestStreak;
+  }
 }
 
 /** Fetch + compute a fresh snapshot, merging onto `prev` when present. */
@@ -270,6 +282,7 @@ async function loadData(args) {
     }
     throw err;
   }
+  applyStreaks(next);
   await writeProfile(args.data, next);
   return next;
 }
@@ -333,6 +346,10 @@ async function renderSections(args, data) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const data = await loadData(args);
+  // Recompute streaks from the loaded calendar so offline and online renders
+  // agree. The padded final week contains future zero days; the ISO date lets
+  // compute drop them (and grants today's not-yet-landed zero a grace day).
+  applyStreaks(data);
   await renderSections(args, data);
   if (args.preview) {
     const { writePreview } = await import("./preview.js");

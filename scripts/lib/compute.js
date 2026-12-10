@@ -2,9 +2,14 @@
 
 import { colorFor } from "./languages.js";
 
-/** days: [{ date, count }] oldest-first -> { currentStreak, longestStreak } */
-export function streaks(days) {
-  const list = [...days].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+/**
+ * days: [{ date, count }] oldest-first -> { currentStreak, longestStreak }.
+ * When `todayIso` (yyyy-mm-dd) is supplied, future padded days are dropped and
+ * an all-zero today is granted grace (its contributions may not have landed).
+ */
+export function streaks(days, todayIso) {
+  let list = [...days].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  if (todayIso) list = list.filter((d) => !(d.date > todayIso));
   let longest = 0;
   let run = 0;
   for (const d of list) {
@@ -17,7 +22,11 @@ export function streaks(days) {
   }
   // Current streak: trailing run of active days.
   let current = 0;
-  for (let i = list.length - 1; i >= 0; i--) {
+  let i = list.length - 1;
+  if (todayIso && i >= 0 && list[i].date === todayIso && (list[i].count || 0) === 0) {
+    i -= 1;
+  }
+  for (; i >= 0; i--) {
     if ((list[i].count || 0) > 0) current += 1;
     else break;
   }
