@@ -11,7 +11,7 @@ export function render(data, ctx = {}) {
 
   const columns = [
     { value: stats.allTimeContributions ?? 0, label: "CONTRIBUTIONS" },
-    { value: stats.commitsLastYear ?? 0, label: "COMMITS" },
+    { value: stats.commitsLastYear ?? 0, label: "COMMITS (1Y)" },
     { value: stats.starsTotal ?? 0, label: "STARS" },
     { value: stats.longestStreak ?? 0, label: "BEST STREAK" },
   ];
