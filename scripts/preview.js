@@ -21,10 +21,9 @@ const SOCIALS = [
 ];
 
 const HERO_ALT =
-  "Animated pixel room: a window with the live India weather, a chalkboard of current obsessions, a monitor scrolling recent commits, and a shelf of language books";
+  "Animated pixel room: a window with the India weather, a chalkboard of current obsessions, a monitor scrolling recent commits, and a shelf of language books";
 const CAPTION =
-  "The window shows the weather in India right now. The monitor scrolls my latest commits; " +
-  "the shelf holds a book for each language I write.";
+  "The monitor scrolls my latest commits; the shelf holds a book for each language I write.";
 
 function projectPairs() {
   const rows = [];

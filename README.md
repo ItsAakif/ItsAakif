@@ -4,9 +4,9 @@
   <a href="https://aakifmudel.xyz/"><img src="assets/socials/portfolio.svg" width="24%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/aakifmudel"><img src="assets/socials/linkedin.svg" width="24%" alt="LinkedIn"></a> <a href="mailto:aakifmudel@gmail.com"><img src="assets/socials/email.svg" width="24%" alt="Email"></a> <a href="https://dev.to/itsaakif"><img src="assets/socials/devto.svg" width="24%" alt="Dev.to"></a>
 </p>
 
-<img src="assets/hero.svg" width="100%" alt="Animated pixel room: a window with the live India weather, a chalkboard of current obsessions, a monitor scrolling my latest commits, and a shelf of language books">
+<img src="assets/hero.svg" width="100%" alt="Animated pixel room: a window with the India weather, a chalkboard of current obsessions, a monitor scrolling my latest commits, and a shelf of language books">
 
-The window shows the weather in India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
 
 <img src="assets/about.svg" width="100%" alt="About Aakif Mudel">
