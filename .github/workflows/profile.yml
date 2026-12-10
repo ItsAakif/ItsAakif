@@ -34,7 +34,10 @@ jobs:
       - name: Generate pixel studio assets
         run: node scripts/generate.js --preview
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PROFILE_TOKEN is an optional classic PAT (read:user, repo) owned by the
+          # account, which lets the contributions query include private contributions;
+          # without it the workflow falls back to the public-only GITHUB_TOKEN.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - run: node scripts/check.js
 
