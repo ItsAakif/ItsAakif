@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:34:24.712Z",
+  "generatedAt": "2026-12-30T12:52:54.248Z",
   "user": {
     "login": "ItsAakif",
     "name": "Aakif Mudel",
@@ -11,16 +11,16 @@
     "publicRepos": 69
   },
   "stats": {
-    "commitsLastYear": 346,
+    "commitsLastYear": 354,
     "pullRequestsLastYear": 2,
     "starsTotal": 33,
-    "allTimeContributions": 1151,
-    "thisYearContributions": 630,
-    "currentStreak": 27,
-    "longestStreak": 27
+    "allTimeContributions": 1159,
+    "thisYearContributions": 638,
+    "currentStreak": 29,
+    "longestStreak": 29
   },
   "calendar": {
-    "totalContributions": 630,
+    "totalContributions": 638,
     "weeks": [
       {
         "days": [
@@ -1698,11 +1698,11 @@
           },
           {
             "date": "2026-12-29",
-            "count": 0
+            "count": 3
           },
           {
             "date": "2026-12-30",
-            "count": 0
+            "count": 5
           },
           {
             "date": "2026-12-31",
@@ -2036,7 +2036,7 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 7389766
+      "bytes": 7880937
     },
     {
       "name": "Jupyter Notebook",
@@ -2124,6 +2124,11 @@
       "bytes": 61768
     },
     {
+      "name": "PowerShell",
+      "color": "#012456",
+      "bytes": 51794
+    },
+    {
       "name": "Typst",
       "color": "#8b949e",
       "bytes": 49313
@@ -2147,11 +2152,6 @@
       "name": "PLpgSQL",
       "color": "#8b949e",
       "bytes": 37703
-    },
-    {
-      "name": "PowerShell",
-      "color": "#012456",
-      "bytes": 31045
     },
     {
       "name": "PHP",
@@ -2249,6 +2249,11 @@
       "bytes": 3278
     },
     {
+      "name": "Inno Setup",
+      "color": "#8b949e",
+      "bytes": 2727
+    },
+    {
       "name": "HCL",
       "color": "#8b949e",
       "bytes": 1872
@@ -2290,9 +2295,9 @@
     }
   ],
   "weather": {
-    "code": 1,
-    "temperature": 24,
-    "icon": "cloud-sun"
+    "code": 0,
+    "temperature": 24.2,
+    "icon": "sun"
   },
   "meta": {
     "source": "github",
