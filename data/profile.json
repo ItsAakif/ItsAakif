@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:09:46.788Z",
+  "generatedAt": "2027-01-01T13:42:26.681Z",
   "user": {
     "login": "ItsAakif",
     "name": "Aakif Mudel",
@@ -8,19 +8,19 @@
     "bio": "Just a normal tech freak\r\n",
     "createdAt": "2021-03-14T17:40:45Z",
     "followers": 16,
-    "publicRepos": 69
+    "publicRepos": 70
   },
   "stats": {
-    "commitsLastYear": 359,
+    "commitsLastYear": 663,
     "pullRequestsLastYear": 2,
     "starsTotal": 33,
-    "allTimeContributions": 1164,
-    "thisYearContributions": 643,
-    "currentStreak": 30,
-    "longestStreak": 30
+    "allTimeContributions": 1474,
+    "thisYearContributions": 948,
+    "currentStreak": 31,
+    "longestStreak": 31
   },
   "calendar": {
-    "totalContributions": 643,
+    "totalContributions": 948,
     "weeks": [
       {
         "days": [
@@ -970,11 +970,11 @@
           },
           {
             "date": "2026-07-23",
-            "count": 0
+            "count": 31
           },
           {
             "date": "2026-07-24",
-            "count": 0
+            "count": 5
           },
           {
             "date": "2026-07-25",
@@ -1178,7 +1178,7 @@
         "days": [
           {
             "date": "2026-09-06",
-            "count": 0
+            "count": 3
           },
           {
             "date": "2026-09-07",
@@ -1538,23 +1538,23 @@
           },
           {
             "date": "2026-11-24",
-            "count": 0
+            "count": 4
           },
           {
             "date": "2026-11-25",
-            "count": 0
+            "count": 20
           },
           {
             "date": "2026-11-26",
-            "count": 0
+            "count": 2
           },
           {
             "date": "2026-11-27",
-            "count": 0
+            "count": 2
           },
           {
             "date": "2026-11-28",
-            "count": 2
+            "count": 10
           }
         ]
       },
@@ -1562,11 +1562,11 @@
         "days": [
           {
             "date": "2026-11-29",
-            "count": 0
+            "count": 12
           },
           {
             "date": "2026-11-30",
-            "count": 0
+            "count": 10
           },
           {
             "date": "2026-12-01",
@@ -1582,11 +1582,11 @@
           },
           {
             "date": "2026-12-04",
-            "count": 20
+            "count": 82
           },
           {
             "date": "2026-12-05",
-            "count": 6
+            "count": 16
           }
         ]
       },
@@ -1594,11 +1594,11 @@
         "days": [
           {
             "date": "2026-12-06",
-            "count": 27
+            "count": 59
           },
           {
             "date": "2026-12-07",
-            "count": 10
+            "count": 14
           },
           {
             "date": "2026-12-08",
@@ -1646,7 +1646,7 @@
           },
           {
             "date": "2026-12-18",
-            "count": 8
+            "count": 52
           },
           {
             "date": "2026-12-19",
@@ -1698,19 +1698,19 @@
           },
           {
             "date": "2026-12-29",
-            "count": 3
+            "count": 7
           },
           {
             "date": "2026-12-30",
-            "count": 6
+            "count": 8
           },
           {
             "date": "2026-12-31",
-            "count": 4
+            "count": 49
           },
           {
             "date": "2027-01-01",
-            "count": 0
+            "count": 5
           },
           {
             "date": "2027-01-02",
@@ -2021,7 +2021,12 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 16223538
+      "bytes": 16232816
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "bytes": 12485366
     },
     {
       "name": "Assembly",
@@ -2032,11 +2037,6 @@
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 9419854
-    },
-    {
-      "name": "Rust",
-      "color": "#dea584",
-      "bytes": 8225868
     },
     {
       "name": "Jupyter Notebook",
@@ -2301,7 +2301,9 @@
   },
   "meta": {
     "source": "github",
-    "partial": false,
-    "warnings": []
+    "partial": true,
+    "warnings": [
+      "weather"
+    ]
   }
 }
